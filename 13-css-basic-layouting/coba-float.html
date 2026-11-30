@@ -47,13 +47,29 @@
       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     }
 
+    .img-left {
+      float: left;
+    }
+
+    .img-right {
+      float: right;
+    }
+
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
     .kolom-container {
       background-color: #f8fafc;
       padding: 10px;
       border-radius: 8px;
+      overflow: auto;
     }
 
     .kolom {
+      float: left;
       width: 31.33%;
       margin: 1%;
       padding: 20px;
@@ -69,6 +85,7 @@
     }
 
     .gallery-item {
+      float: left;
       width: 150px;
       height: 150px;
       margin: 10px;
@@ -96,17 +113,30 @@
 
   <h1>Eksperimen CSS Float</h1>
 
-  <section class="text-wrapping">
+  <section class="text-wrapping clearfix">
     <h2>1. Text Wrapping</h2>
-    <img src="https://picsum.photos/id/10/200/200" alt="Gambar 1">
+    <img src="https://picsum.photos/id/10/200/200" alt="Gambar 1" class="img-left">
     <p>
-      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo, dolor, culpa blanditiis pariatur ut quos
-      voluptatum commodi atque, ipsa est odio! Perferendis rerum similique, blanditiis, voluptatibus exercitationem
-      soluta minus laboriosam unde odit quas minima optio commodi culpa pariatur, aliquid ducimus. Eos distinctio
-      nesciunt aspernatur minus reiciendis quas aperiam atque quae!
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit, explicabo eveniet voluptates aliquid velit
+      vitae quibusdam nemo corporis, libero vero veniam sed optio saepe nobis! Fuga alias numquam quae est sint quam,
+      blanditiis earum eligendi assumenda harum amet et, facilis magnam nobis nulla qui optio sapiente accusamus libero
+      necessitatibus, quidem hic. Eos eum officiis, ab ipsum iusto, enim voluptates dicta dignissimos eaque aspernatur
+      doloremque vitae fugiat quo et. Adipisci voluptas, quidem delectus autem laudantium, assumenda consequuntur
+      commodi rem incidunt officia magni. Ex qui, accusamus reiciendis blanditiis corrupti assumenda porro nostrum
+      voluptatibus ullam est quo! Quo voluptatibus iste praesentium qui in blanditiis harum! Facilis animi quis omnis
+      quidem illo. Sint id blanditiis accusamus, perferendis in non veniam pariatur minus laudantium culpa. Illo dolor,
+      obcaecati a accusantium exercitationem, tenetur quae dignissimos dolorum tempore rem, animi earum tempora dicta
+      quis assumenda cumque. Ut dicta nesciunt animi rerum aspernatur impedit saepe id alias illo tempore laborum minus
+      ea modi temporibus dignissimos ab ullam perspiciatis voluptatum, nisi cupiditate necessitatibus. Impedit fugiat
+      optio mollitia neque quaerat, autem quisquam? Obcaecati autem quisquam neque blanditiis facilis nihil facere
+      repudiandae dicta dolor. Temporibus, consequatur, iure doloribus facilis mollitia omnis porro exercitationem,
+      fugit placeat distinctio debitis ipsa! Blanditiis consequatur sunt adipisci in, error cumque quae nobis omnis.
+      Debitis repellendus, blanditiis tempore fuga dicta, ullam possimus cumque impedit eaque maiores quasi modi et,
+      doloribus officiis eveniet quod architecto illo quo enim dignissimos molestiae error itaque? Aliquid, ducimus
+      quibusdam minima perspiciatis quidem soluta ea laborum illo necessitatibus ut ullam. Voluptatibus, quas velit!
     </p>
 
-    <img src="https://picsum.photos/id/20/200/200" alt="Gambar 2">
+    <img src="https://picsum.photos/id/20/200/200" alt="Gambar 2" class="img-right">
     <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Culpa, voluptatum optio! Iure nam aspernatur ipsam
       maxime architecto, exercitationem dolores voluptates quia delectus! Animi, illum iusto rerum est consectetur quis
       vel amet? Nesciunt, harum alias eum fugit nemo fuga sit suscipit unde perferendis necessitatibus earum, possimus
@@ -134,7 +164,7 @@
 
   <section>
     <h2>3. Image Gallery</h2>
-    <div class="gallery-container">
+    <div class="gallery-container clearfix">
       <div class="gallery-item">
         <img src="https://picsum.photos/id/30/150/150" alt="Gallery 1">
       </div>
